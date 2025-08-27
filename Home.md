@@ -17,6 +17,11 @@ GSDB API is a RESTful service to manage users, games, and saved data.
 
 ---
 
+## How to download media from GSDB
+
+GSDB offers download via the "Assets" API Endpoint. For more information, check the complete [GSDB API Docs](https://gsdb-server.onrender.com/docs) made with Swagger UI.
+
+
 ## Authentication
 All endpoints require an API key as a Bearer token:
 
