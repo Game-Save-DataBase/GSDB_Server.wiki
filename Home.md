@@ -2,11 +2,11 @@
 
 Welcome to the GSDB API documentation.  
 
-This wiki contains all information about available endpoints, models, and authentication.  
+This wiki is structured by models, with examples of endpoints and links to the full Swagger UI for reference.
 
 ## Table of Contents
-- [Authentication](Authentication.md)
-- [Users](Users.md)
-- [Games](Games.md)
-- [Saves](Saves.md)
+- [Introduction](Introduction.md)
 - [Models](Models.md)
+- [Users](Users/README.md)
+- [Games](Games/README.md)
+- [Saves](Saves/README.md)

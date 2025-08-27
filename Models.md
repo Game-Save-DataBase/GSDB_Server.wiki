@@ -1,9 +1,12 @@
 # Models
 
-Here you can describe all database models: Users, Games, Saves, etc.  
+GSDB API has the following main models:
+
+- [Users](Users/README.md)
+- [Games](Games/README.md)
+- [Saves](Saves/README.md)
+
+Each model has example endpoints and a link to the full Swagger UI for more details.
 
 ## Table of Contents
-- [Users Model](#users-model)
-- [Games Model](#games-model)
-- [Saves Model](#saves-model)
 - [Back to Home](Home.md)
