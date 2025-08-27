@@ -5,6 +5,8 @@ Welcome to the GSDB API documentation.
 ## Table of Contents
 
 - [Introduction](Introduction.md)
-- [Users](Users.md)
+- [Savedatas](Saves.md)
 - [Games](Games.md)
-- [Saves](Saves.md)
+- [Platforms](Platforms.md)
+- [Tags](Tags.md)
+- [Users](Users.md)
