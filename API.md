@@ -70,7 +70,7 @@ Query parameter functions like any other parameter, but you have to specify the 
 | Users   | user | ?user.userName=john |
 | Games   | game | ?game.title[like]=borderlands |
 | Platforms   | platform | ?platform.abbreviation=3DS |
-| Savedatas   | savedata | ?user.userName=john |
+| Savedatas   | savedata | ?savedata.title="full save" |
 | Tags   | tag | ?tag.name=main-story |
 
 ---
